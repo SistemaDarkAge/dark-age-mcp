@@ -174,7 +174,7 @@ Em `referencias/`:
 
 ## Versão
 
-Pacote 1.12.1+7ce724ac, commit 4720afa6. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
+Pacote 1.12.1+7ce724ac, commit 5fbbf451. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
 
 ## Limites de uso
 

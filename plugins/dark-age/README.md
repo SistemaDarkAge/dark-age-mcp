@@ -7,4 +7,3 @@ usar o site: campanhas, criação de personagem, Ficha Universal, mapas 2D, 2.5D
 Depois de instalar, faça login no Dark Age: no Claude Code, digite `/mcp` e escolha `dark-age`; no Codex, rode `codex mcp login dark-age`. A IA só vê e altera o que você
 mesmo pode no site, e toda alteração precisa da sua confirmação no chat. Desconecte quando quiser na página
 Conexões de IA do site.
-Para instalar no Claude Code: `/plugin install dark-age --marketplace SistemaDarkAge/dark-age-mcp`
