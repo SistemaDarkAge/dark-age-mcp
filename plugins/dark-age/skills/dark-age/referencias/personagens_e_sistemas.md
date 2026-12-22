@@ -38,6 +38,10 @@ As etapas aparecem conforme o sistema e a campanha:
 6. **Habilidades**: escolhe as habilidades liberadas pelos níveis somados.
 7. **Final**: nome e imagem são obrigatórios; o resto pode ficar para depois.
 
+Na criação, **Animar token** abre o animador: a imagem já começa a se mexer sozinha, e a pessoa escolhe uma animação pronta ou ajusta os detalhes. Animar é no site; o conector só envia imagem parada.
+
+**Ficha de ameaça (Ordem Paranormal):** no site, o mestre escolhe entre **NPC** (a ficha normal) e **Ameaça**, uma ficha própria de criatura com elemento, tamanho, atributos, PV, Defesa, testes, presença e ações. Os jogadores não veem os números dela. O conector não cria essa ficha (`personagem` cria um NPC com a ficha normal) e lê só a parte comum dela: atributos, status, itens e habilidades. Se o mestre quiser a ficha de ameaça, prepare os textos e a imagem com ele e indique a criação no site. Para mudar PV, Defesa ou ataques de uma ameaça que já existe, também indique a ficha no site, para os números não ficarem diferentes entre a ficha e o token.
+
 Depois de criado, o personagem evolui pela tela de evolução (subir e descer nível), que guarda o histórico de escolhas.
 
 ## Como ajudar a criar um personagem

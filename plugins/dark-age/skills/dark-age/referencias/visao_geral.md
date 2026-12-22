@@ -34,12 +34,14 @@ Use sempre os nomes que aparecem no Dark Age. Se um dado não vier das ferrament
 | `habilidades` | Habilidades da campanha: ativas e passivas, vínculos, criar e editar |
 | `itens` | Loja de itens: tipos, custo, ações de ataque e dano |
 | `npcs_e_criaturas` | NPCs e criaturas: retrato (enviar_imagem, listar_imagens), raça, classe, atributos |
+| `rpg_solo` | Criar uma história para jogar sozinho: perguntas, escolhas, testes, cenas, sons, combate e finais |
 | `ideias_da_comunidade` | Nomes, histórias, combinações, atributos, status, bônus e habilidades que os jogadores mais criam, e o que as mesas usam na Ficha Universal |
 
 ## Vocabulário do Dark Age
 
 - **Campanha**: a mesa. Tem um mestre, jogadores, um sistema, mapas, personagens, itens e o Espaço da História.
 - **Sistema**: o conjunto de regras (D&D 5e, Tormenta20, Ordem Paranormal...). Define a ficha, os atributos, as raças, classes, origens e habilidades.
+- **RPG Solo**: aventuras para uma pessoa jogar sem mestre e sem campanha. Quem escreve usa o Criador, no Estúdio.
 - **Ficha Universal**: um "sistema" livre em que o mestre desenha a própria ficha. Serve para homebrew e para sistemas que não têm ficha pronta.
 - **Personagem**: a ficha. **Token** (ou entidade): a peça do personagem no mapa. Um personagem pode ter vários tokens.
 - **Stats**: no banco, atributos, perícias e status são todos "stats", agrupados em tipos (Atributos, Perícias, Status Base...). Cada um tem uma **sigla** (FOR, DES, PV) usada nas fórmulas de dado.
@@ -51,6 +53,8 @@ Use sempre os nomes que aparecem no Dark Age. Se um dado não vier das ferrament
 Com a permissão **alterar campanhas**, a IA monta a campanha inteira pela conversa: cria a campanha, a Ficha Universal, a história, o Espaço da História, personagens de jogador, NPCs e criaturas, itens, habilidades, handouts e os mapas 2D, 2.5D e 3D com tokens, pistas e portais, e altera handouts e habilidades que já existem. Leia o guia `montar_campanha` antes de começar: ele traz o fluxo, a ordem sugerida e qual guia cobre cada tipo.
 
 Em resumo: `preparar_pedido` (ou `preparar_campanha`) devolve um resumo sem gravar nada; a pessoa confirma no chat; `aplicar_pedido` grava. Antes de oferecer algo numa campanha, chame `minhas_permissoes`: o papel e as opções da campanha dizem o que a pessoa pode fazer, igual ao site. Para uma aventura inteira use `preparar_conjunto`, que mostra uma prévia só.
+
+Uma história de RPG Solo não depende de campanha: use `preparar_historia_solo`, com a mesma confirmação (guia `rpg_solo`).
 
 ## Limites atuais do conector
 

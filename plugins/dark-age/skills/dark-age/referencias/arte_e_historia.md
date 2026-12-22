@@ -23,6 +23,8 @@ Use estas ideias para entender o tom de cada sistema. Os personagens dos exemplo
 - **Feiticeiros & Maldições v2.0 e v2.5** — Sugira mangá de ação sobrenatural ou ilustração urbana de alto contraste. Uniforme personalizado, roupa de rua ou traje cerimonial conforme a origem da pessoa. Um feiticeiro costura o punho do casaco a cada promessa quebrada. Que voto ainda pode cumprir? Destaque a mão e uma única cor de efeito. Confira a técnica na versão escolhida.
 - **Slasher** — Pergunte a década e o lugar quando indefinidos. Ofereça suspense cinematográfico ou ilustração de cartaz retrô sem letras. Uma monitora de acampamento usa capa de chuva amarela e traz as chaves da única van. Por que ela se recusa a sair antes de encontrar o irmão? Preserve a identidade do antagonista quando for segredo.
 
+Para capa, fundos e retratos de uma história para jogar sozinho, veja “Imagem, clima e som” no guia `rpg_solo`.
+
 ## Enquadramento e medidas
 
 Formato do token: Dentro de uma campanha, `tokens_com_borda` (em `obter_campanha`) é a preferência da mesa para o recorte 2D: ligado é retrato de rosto e ombros, desligado é corpo inteiro com fundo transparente. Use sem perguntar o formato, a menos que a pessoa peça outro de forma explícita (atenda e explique o efeito: com borda o 2D recorta em círculo, e no 3D o token aparece sempre sem borda, então para um mapa 3D o corpo inteiro serve mesmo com a borda ligada). Se o campo não vier, pergunte só o formato. Nunca mude a configuração da campanha. Enviar a arte para a galeria continua pedindo a autorização da pessoa. Fora de campanha, pergunte.

@@ -37,6 +37,8 @@ Sugestões: investigação num lugar escuro funciona em 3D com lanterna, ou em 2
 4. Com o mapa aberto, o mestre aperta **H** para editar: Mundo (terreno, água, vegetação, grade), Céu e clima, Luz (sol e luzes pontuais), Construir (cidade, vila, masmorra, caverna), Objetos (catálogo e pincel de espalhar), Elenco (personagens e pontos de interesse) e Acabamento (estilo, sons, qualidade).
 5. **Salvar** para os jogadores verem as mudanças; **Modo jogo** volta à mesa.
 
+O editor também troca a textura do chão (grama, neve, areia, calçamento, lama, rocha, concreto, cascalho, tábuas, tijolos e outras) e o estilo do céu: procedural ou **Por imagem**. Com o plano Duque ou Arquiduque do dono da campanha, o mestre envia a própria imagem de chão e de céu, com uma opcional para a noite (JPG, PNG ou WebP de até 20 MB). Para o chão, use uma textura quadrada sem emendas. Isso se faz no site, não pelo conector.
+
 O mundo 3D é gerado no navegador do mestre a partir de uma receita (cenário, bioma e semente), e o mestre vê o mapa sendo montado.
 
 Dentro do 3D:
