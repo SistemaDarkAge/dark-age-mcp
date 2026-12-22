@@ -1,0 +1,16 @@
+{
+  "name": "dark-age-mcp",
+  "owner": {
+    "name": "Dark Age"
+  },
+  "metadata": {
+    "description": "Plugins oficiais do Dark Age para apps de IA."
+  },
+  "plugins": [
+    {
+      "name": "dark-age",
+      "source": "./plugins/dark-age",
+      "description": "Mesa virtual de RPG Dark Age: conector com as suas campanhas e a skill que explica o site."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "dark-age",
+  "version": "1.12.1+7ce724ac",
+  "description": "Mesa virtual de RPG Dark Age: conector com as suas campanhas e a skill que explica o site.",
+  "author": {
+    "name": "Dark Age"
+  },
+  "homepage": "https://hom.darkagerpg.com/ConectarSuaIA",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Dark Age",
+    "shortDescription": "Monte e consulte as suas campanhas de RPG",
+    "longDescription": "Mesa virtual de RPG Dark Age: conector com as suas campanhas e a skill que explica o site.",
+    "developerName": "Dark Age",
+    "category": "Games",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Quais campanhas eu tenho no Dark Age?",
+      "Monte uma aventura no Dark Age com uma vila, uma taverna e uma masmorra."
+    ]
+  }
+}

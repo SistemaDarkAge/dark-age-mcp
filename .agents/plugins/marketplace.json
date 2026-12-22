@@ -1,0 +1,20 @@
+{
+  "name": "dark-age-mcp",
+  "interface": {
+    "displayName": "Dark Age"
+  },
+  "plugins": [
+    {
+      "name": "dark-age",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dark-age"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Games"
+    }
+  ]
+}

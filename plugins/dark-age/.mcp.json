@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dark-age": {
+      "type": "http",
+      "url": "https://hom.darkagerpg.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+# Jogando na mesa do Dark Age
+
+## Dados
+
+Três jeitos de rolar:
+- **Roleta de dados (tecla D)**: segure D, leve o mouse até o dado e solte para rolar. Soltar no centro cancela.
+- **Menu de dados**: quantidade de dados, rolagem combinada, vantagem, desvantagem e repetir a última. No celular, agitar o aparelho rola os dados.
+- **Chat**: fórmula entre `!( )`.
+
+## Chat
+
+- `!(1d20 + FOR)` rola um d20 e soma o FOR da ficha do personagem atual. As siglas são as do sistema (veja `detalhar_sistema`) ou as da Ficha Universal.
+- `!(max(FOR, DES))` usa o maior entre dois valores.
+- `!vote Qual caminho seguir?, Ponte, Túnel, Floresta` cria uma enquete clicável; cada jogador vota e pode trocar o voto.
+- Responder uma mensagem mantém a citação. O mestre tem o botão de olho para mensagens e rolagens ocultas.
+
+## Iniciativa e combate
+
+1. No menu de ferramentas do mestre, abra o painel de iniciativa. Ele lista os tokens do **mapa atual**, então coloque os tokens antes.
+2. Marque quem luta: jogadores à esquerda, personagens do mestre à direita. Com vários tokens do mesmo personagem, escolha um a um. Dá para mudar no meio da luta; quem entra rola na hora.
+3. O botão principal muda de estado: **Preparar** rola as iniciativas, **Iniciar** abre a ordem de turnos, **Finalizar** encerra e limpa a cena.
+4. A barra de turnos mostra a vez atual. O mestre avança, volta, passa a vez e reordena.
+5. O botão de coração no menu rápido mostra a vida de cada personagem e do grupo.
+
+Nos sistemas oficiais e na Ficha Universal, ações de habilidades e itens podem rolar ataque e dano e aplicar dano e cura nas barras de status (automação de combate), respeitando crítico e condições do sistema.
+
+## Visão dinâmica e Fog of War
+
+Liberado em todos os planos.
+- Com a visão dinâmica ligada, cada jogador vê só o que o personagem enxerga: distância, paredes e, se a campanha usar, cone de visão (girar o token muda a direção).
+- **Shift + V** liga ou desliga o Fog of War para todos; **V** alterna a visão do mestre, para testar.
+- **Paredes** são invisíveis e só dizem onde o olhar para. **Portas** fechadas bloqueiam; abertas deixam passar. Salve as paredes depois de editar.
+- O alcance base é multiplicado pela visão do personagem (Slider de Visão na ficha) e pela escala do mapa.
+- Dica: desenhe as paredes com o mapa já ajustado à grade e caminhe com um token para achar frestas.
+
+## Música, sons e clima
+
+- **Músicas**: biblioteca e playlists; o player controla loop, faixas e o volume enviado aos jogadores. Dá para importar playlists de outras campanhas.
+- **Soundboard**: centenas de sons prontos (criaturas, combate, natureza, magia, horror). Clique para prévia só sua; play toca para a mesa.
+- **Efeitos sonoros** rodam por cima da trilha, uma vez ou em loop, com volume próprio.
+- **Clima no mapa**: chuva, chuva vista de cima, taverna, neve, vento, névoa, magia e subaquático são livres; partículas, folhas, poeira, calor, tempestade, nevasca e os ajustes finos (quantidade, velocidade, cor...) são do plano Duque. Um ajuste de cor geral simula manhã, tarde, noite ou madrugada sem trocar a imagem.
+
+## Ferramentas da mesa pelo conector
+
+Ver: `listar_ferramentas_mesa` (configuração e estado atuais). Criar ou alterar: `preparar_pedido` tipo `ferramenta_mesa` (mestre e assistente; `minhas_permissoes` mostra `configura_ferramentas_mesa`; os limites por plano valem para o dono da campanha). A mesa só recebe a ferramenta **depois do sim e da gravação**, como se o mestre tivesse salvo no painel: a prévia e o ensaio de um conjunto não mostram nada aos jogadores. Ao **editar**, quem já via a ferramenta (inclusive uma lista de pessoas escolhidas no site) e a posição dela no painel continuam como estavam; a prévia diz quem vê. Escolher pessoas específicas é feito no site. Baralho, mesa de jogo (cassino) e a ligação de um cadeado a uma porta ficam no site.
+
+```json
+{ "tipo": "relogio", "nome": "A tempestade chega", "visibilidade": "todos", "jogadores_operam": false,
+  "config": { "segmentos": 6, "preenchidos_iniciais": 1, "cor": "#ef5350", "rotulos": ["Nuvens", "Vento", "Chuva"], "descricao": "Quando enche, o navio afunda." } }
+```
+
+`config` de cada tipo (o servidor ajusta o que passar do limite e recusa o que for inválido):
+- **relogio**: `segmentos` (1 a 24), `preenchidos_iniciais`, `cor`, `estilo`, `rotulos` (um por segmento), `descricao`.
+- **contador**: `minimo`, `maximo`, `passo`, `valor_inicial`, `icone`, `unidade`, `cor`, `descricao`.
+- **timer**: `modo` ("regressivo" com `duracao_s` de 1 segundo a 7 dias, ou "cronometro"), `cor`, `descricao`.
+- **tabela** (tabela de rolagem): `faces` (2 a 1000), `quantidade` de dados (1 a 10) e `entradas`: [{ "de": 1, "ate": 5, "texto": "Nada acontece" }, ...] cobrindo a faixa dos dados.
+- **cadeado**: `rodas`: [{ "simbolos": 10, "tipo": "numero" }] (tipo "numero" ou "letra"), `solucao`: [um valor por roda, de 0 a símbolos-1], `inicial`, `tentativas_max` (0 = sem limite), `dica`, `visual` ("classico", "3d", "3d-bronze", "3d-neon", "3d-ferro"), `cores`, `descricao`. A solução só o mestre vê; ligue o cadeado a uma porta ou pista no site.
+
+Em todas: `"na_mesa": true` deixa a ferramenta fixada na mesa. `visibilidade` "mestre" esconde dos jogadores (útil enquanto monta); `jogadores_operam` deixa os jogadores usarem.
+
+
+## Palco: roteiros pelo conector
+
+`listar_roteiros_palco` mostra os roteiros; o tipo `roteiro_palco` cria ou substitui um (`{ "nome", "id_roteiro"?, "passos": [...] }`). Passos: `entra`, `sai`, `move` (com `slot`), `espelha`, `enquadra`, `expressao` (com `id_imagem`), `fala` (com `texto`; `modo` "pensamento" exige `id_entidade`), `limpa`, `oculta`, `reage` e `cartao` (com `titulo`). Os `id_entidade` vêm de `listar_entidades_personagem` (personagem é a ficha; entidade é uma peça dela; token é a peça num mapa; um personagem pode ter várias peças numeradas: escolha pelo `Numero_da_peca` e pelo mapa dos tokens). Antes de substituir um roteiro, leia com `ler_roteiro_palco`; se ele mudar depois da prévia, o pedido é recusado. **O conector só grava**: o roteiro toca quando o mestre clica no site, e nada é transmitido aos jogadores.

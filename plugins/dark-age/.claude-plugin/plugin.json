@@ -1,0 +1,9 @@
+{
+  "name": "dark-age",
+  "version": "1.12.1+7ce724ac",
+  "description": "Mesa virtual de RPG Dark Age: conector com as suas campanhas e a skill que explica o site.",
+  "author": {
+    "name": "Dark Age"
+  },
+  "homepage": "https://hom.darkagerpg.com/ConectarSuaIA"
+}
