@@ -26,6 +26,8 @@ Depois de criada, a IA monta o resto pela conversa: personagens de jogador, NPCs
 
 No painel da campanha, na lista de jogadores, o mestre abre o **convite por link**, ativa o link e envia (Discord, WhatsApp). Quem abre logado entra direto; quem não tem conta cria uma grátis. Qualquer pessoa com o link entra, então trate o link como chave: quando a mesa encher, desative ou gere outro.
 
+Pelo conector, o dono pede o link: tipo `convite_campanha` com `{}` liga o convite e, depois do sim, a resposta traz o endereço para enviar (se já existe, volta o mesmo). `{ "ativo": false }` desliga. Se o link mudar entre a prévia e o sim, o pedido volta como conflito e nada muda: prepare outro e mostre o resumo novo. Num conjunto, use uma vez só. Avise que qualquer pessoa com o link entra e entregue-o só a quem pediu, sem escrevê-lo em handout, história ou outro texto da campanha.
+
 ## Planos
 
 Use `meu_plano` para saber o plano da pessoa, quantas campanhas ela ainda pode criar e a tabela completa do que cada plano libera. Resumo:
@@ -73,6 +75,22 @@ A campanha criada pelo conector já nasce pronta para jogar: o passo a passo ini
 
 Valor positivo é buff, negativo é debuff. As siglas são as do sistema (`detalhar_sistema`) ou, na Ficha Universal, os identificadores numéricos da ficha. Para alterar uma condição da campanha, informe `id_condicao`; as do sistema não mudam. Quem recebe a condição (e por quantos turnos) é decidido na mesa.
 
+
+## Raças, classes e origens próprias
+
+O mestre cria opções que só existem na campanha dele. Tipos `raca_campanha`, `classe_campanha` e `origem_campanha`:
+
+```json
+{ "nome": "Draconato", "descricao": "Sangue de dragão corre nas veias.", "id_imagem": "00000000-0000-0000-0000-000000000001",
+  "bonus": [{ "sigla": "FOR", "valor": 2 }, { "sigla": "CAR", "valor": 1 }] }
+```
+
+- Raça e classe principais precisam de imagem (`enviar_imagem` ou `listar_imagens`). Sub-raça (`id_raca_pai`) e subclasse (`id_classe_pai`) usam a imagem da principal e podem partir de uma do sistema. Origem não tem imagem.
+- `bonus` vale em raça e origem. Classe não tem bônus direto no site: crie uma habilidade com `id_classe`, `nivel` e `bonus` (guia `habilidades`).
+- Num conjunto, crie a classe primeiro e as habilidades depois, com `"id_classe": "$classe"`.
+- Para alterar, informe `id_raca`, `id_classe` ou `id_origem` e só o que muda (`remover_bonus` tira). As do sistema não mudam.
+- Na Ficha Universal os bônus entram por item, habilidade ou direto no personagem.
+- Antes de criar, veja em `detalhar_sistema` com `id_campanha` se já existe: o site recusa nome repetido.
 
 ## Alterar nome, descrição e capa
 

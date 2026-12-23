@@ -113,4 +113,8 @@ Num prédio que já tem andares, mande só os novos (com o número seguinte): o 
 
 ## Ajustar um token que já está no mapa
 
-Tipo `editar_token`, só o mestre: `{ "id_token", "rotacao": 0-359, "rotacao_visao": 0-359, "espelhado": true, "escondido": false, "tamanho": 1.5 }` (ou `"limpar_tamanho": true`). A prévia mostra o antes e o depois; se o token mudar no site antes de aplicar, o pedido é recusado. Jogadores com a mesa aberta recebem a mudança só depois de gravada. Borda, variação de imagem e visão ainda não têm pedido no conector.
+Tipo `editar_token`, só o mestre: `{ "id_token", "rotacao": 0-359, "rotacao_visao": 0-359, "espelhado": true, "escondido": false, "tamanho": 1.5 }` (ou `"limpar_tamanho": true`). A prévia mostra o antes e o depois; se o token mudar no site antes de aplicar, o pedido é recusado. Jogadores com a mesa aberta recebem a mudança só depois de gravada. 
+
+Barco, carroça ou montaria no mapa 2D: `"camada"` (-100 a 100, menor fica por baixo), `"transportar": true` (ao mover ou girar na mesa, leva quem está em cima, numa camada maior) e `"ignorar_transporte": true` (quem voa fica no lugar). Exemplo: barco com `"camada": -1, "transportar": true` e tripulação na camada 0. Vale para a peça em todos os mapas em que ela está. O transporte acontece quando alguém arrasta ou gira na mesa; girar por este pedido não leva os passageiros. Para objetos do mapa, isso se configura só no site.
+
+Borda e visão ainda não têm pedido no conector.

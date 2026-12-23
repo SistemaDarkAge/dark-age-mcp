@@ -40,9 +40,68 @@ As etapas aparecem conforme o sistema e a campanha:
 
 Na criação, **Animar token** abre o animador: a imagem já começa a se mexer sozinha, e a pessoa escolhe uma animação pronta ou ajusta os detalhes. Animar é no site; o conector só envia imagem parada.
 
-**Ficha de ameaça (Ordem Paranormal):** no site, o mestre escolhe entre **NPC** (a ficha normal) e **Ameaça**, uma ficha própria de criatura com elemento, tamanho, atributos, PV, Defesa, testes, presença e ações. Os jogadores não veem os números dela. O conector não cria essa ficha (`personagem` cria um NPC com a ficha normal) e lê só a parte comum dela: atributos, status, itens e habilidades. Se o mestre quiser a ficha de ameaça, prepare os textos e a imagem com ele e indique a criação no site. Para mudar PV, Defesa ou ataques de uma ameaça que já existe, também indique a ficha no site, para os números não ficarem diferentes entre a ficha e o token.
+**Ficha de ameaça (Ordem Paranormal):** no site, o mestre escolhe entre **NPC** (a ficha normal, igual à dos agentes) e **Ameaça**, uma ficha própria de criatura. Pelo chat também dá: veja "Ficha de ameaça" abaixo.
 
 Depois de criado, o personagem evolui pela tela de evolução (subir e descer nível), que guarda o histórico de escolhas.
+
+## Ficha de ameaça (Ordem Paranormal)
+
+Use para monstros e inimigos em campanha de Ordem Paranormal com a ficha do sistema. Para um aliado ou uma pessoa que joga como agente, use a ficha normal. Só o dono da campanha cria e altera, e os jogadores não recebem os números.
+
+1. Pergunte o que falta, numa mensagem só: conceito da criatura, elemento, quão perigosa ela é para o grupo (quantos agentes e qual NEX) e a imagem. Se a pessoa tem a ficha no livro ou anotada, copie os números dela. Se não tem, proponha os números, diga que são sugestão sua e ajuste com ela. Nunca apresente número inventado como sendo do livro.
+2. Prepare com o tipo `personagem`, `papel` criatura e o campo `ameaca`. Atributos, PV, Defesa e tamanho vão dentro de `ameaca`. Não use classe, origem nem `status`.
+3. Mostre a prévia inteira. Depois do sim, a criatura entra no grupo do mestre com a ficha pronta, e cada ataque vira um item com ação que rola no chat.
+4. Para pôr no mapa, use `posicionar_personagem`. O token já nasce no tamanho certo.
+
+<!-- exemplo:ameaca -->
+```json
+{
+  "nome": "Vigia do Farol",
+  "papel": "criatura",
+  "descricao": "Um faroleiro que nunca largou o posto, com a lanterna presa no lugar dos olhos.",
+  "ameaca": {
+    "vd": 40,
+    "elemento": "Energia",
+    "elementosSecundarios": ["Medo"],
+    "tipo": "Criatura",
+    "tamanho": "Grande",
+    "pv": 90,
+    "defesa": 20,
+    "deslocamento": 9,
+    "percepcaoEspecial": "Percepção às cegas",
+    "atributos": { "AGI": 2, "FOR": 3, "INT": 1, "PRE": 2, "VIG": 3 },
+    "pericias": {
+      "Percepção": { "dados": 2, "bonus": 5 },
+      "Iniciativa": { "dados": 2, "bonus": 5 },
+      "Fortitude": { "dados": 3, "bonus": 10 },
+      "Reflexos": { "dados": 2, "bonus": 5 },
+      "Vontade": { "dados": 2, "bonus": 5 }
+    },
+    "presenca": { "dt": 15, "dano": "2d6", "nex": 40 },
+    "resistencias": { "Eletricidade": 10, "Corte": 5 },
+    "vulnerabilidades": ["Conhecimento"],
+    "imunidades": ["Mental"],
+    "acoes": [
+      {
+        "nome": "Golpe de corrente",
+        "tipo": "padrão",
+        "descricao": "A corrente da âncora varre o corredor.",
+        "ataques": [
+          { "nome": "Corrente", "alcance": "Curto", "quantidade": 2, "dados": 3, "bonus": 10, "critico": 19, "multiplicador": 2, "danos": [{ "valor": "2d8+5", "tipo": "Impacto" }, { "valor": "1d6", "tipo": "Eletricidade" }] }
+        ]
+      },
+      { "nome": "Facho cegante", "tipo": "completa", "descricao": "Quem olhar para a luz faz um teste de Reflexos (DT 18) ou fica cego por uma rodada." }
+    ],
+    "poderes": [{ "nome": "Luz faminta", "descricao": "Lâmpadas e lanternas a até 9 m se apagam quando ela entra na cena." }]
+  }
+}
+```
+
+- `dados` é quantos d20 a criatura rola, ficando com o maior; `bonus` soma ao resultado. Em `danos`, só dados e números, como `2d6+3`: siglas de atributo não entram.
+- Uma ação sem `ataques` e cada item de `poderes` viram habilidades da criatura, só com texto. Dano ou teste automático além do ataque sai pelo tipo `acao`.
+- **Para mudar depois**, leia com `ler_personagem` (o campo `ameaca` traz a ficha inteira) e prepare `ficha_ameaca` só com o que muda. `atributos` e `pericias` mudam um a um. `acoes`, `poderes`, `resistencias` e as outras listas são trocadas inteiras: devolva a lista completa, com o que já estava lá.
+- Não use `ajustar_valores` nem `evoluir_personagem` numa ameaça. Os itens dos ataques são refeitos a cada alteração da ficha, então não edite esses itens por fora.
+- Tema, cores e efeitos da ficha são ajustados no site. Um NPC que já existe com a ficha normal não vira ameaça pelo conector: crie a ameaça e, se a pessoa quiser, ela exclui o antigo no site.
 
 ## Como ajudar a criar um personagem
 
@@ -119,7 +178,7 @@ Se o sistema não usa evolução automática, o personagem não sobe de nível p
 
 ## Sem campanha: a biblioteca pessoal
 
-`preparar_na_biblioteca` cria o que fica só na biblioteca da pessoa: `personagem` avulso, `habilidade`, `item` e `habilidade_personagem` (dar uma habilidade a um avulso). Informe `id_sistema`. Mapas e handouts sempre pertencem a uma campanha, e Ficha Universal também precisa de uma.
+`preparar_na_biblioteca` cria o que fica só na biblioteca da pessoa: `personagem` avulso, `habilidade`, `item` (e `editar_item`) e `habilidade_personagem` (dar uma habilidade a um avulso). Informe `id_sistema`. Mapas e handouts sempre pertencem a uma campanha, e Ficha Universal também precisa de uma.
 
 ## Trazendo uma ficha de outro site
 
@@ -136,6 +195,17 @@ A pessoa anexa na conversa o arquivo que exportou (PDF, JSON ou o texto da ficha
    Apresente, por valor, "na ficha X, no Dark Age Y, porque Z" e **pergunte se quer ajustar**. Só então use `ajustar_valores` com o valor final e, em `motivo`, de onde vem a diferença. Se não der para saber a causa, diga isso em vez de afirmar.
 6. Diga à pessoa o que foi ajustado, o que não tinha correspondente e o que ficou sem explicação. Ajuste sem causa conhecida só se ela pedir.
 
+
+## Mudanças pequenas na ficha
+
+Todas pedem que a pessoa controle o personagem ou seja o mestre (o assistente muda só o nome e o retrato dos personagens dos outros). Leia antes com `ler_personagem`, que traz os bônus da ficha, as resistências, as anotações e as imagens do token, com os ids.
+
+- **Nome ou retrato**: tipo `editar_personagem` com `{ "id_personagem", "nome", "id_imagem" }`, só o que muda. A história muda por `descricao_personagem`.
+- **Bônus direto na ficha** (bênção, maldição, recompensa): tipo `bonus_personagem` com `{ "id_personagem", "nome": "Bênção do Sol", "siglas": ["FOR", "DES"], "valor": 2 }`. Para mudar um que existe, mande o `id_bonus` e só o que muda; `"ativo": false` guarda sem contar; `"remover": true` tira. Os tipos (`somar`, `minimo`, `ignorar_formula`, `limitar`) são os do guia `itens`. O que vem de item, habilidade, raça ou origem se muda lá.
+- `bonus_personagem` é para algo que aconteceu na história. Para igualar a ficha a um material de fora, use `ajustar_valores`, que calcula a diferença.
+- **Resistências**: tipo `resistencia_personagem` com `{ "id_personagem", "resistencias": [{ "tipo": "Fogo", "afinidade": "resistente", "reducao_percentual": 50 }] }`. Muda só os tipos citados; `"afinidade": "normal"` tira.
+- **Anotações do personagem**: tipo `anotacao_personagem` com `{ "id_personagem", "titulo", "texto" }`. Com `id_anotacao` altera uma que existe, e `"acrescentar": true` junta ao fim em vez de trocar. Serve para o jogador guardar pistas, dívidas e planos. O mestre também lê essas anotações; diga isso se o jogador for escrever um segredo.
+- **Outra imagem para o token** (forma de lobo, ferido, disfarçado): tipo `imagem_token` com `{ "id_personagem", "id_imagem", "nome": "Forma de lobo" }`. O retrato da ficha não muda. Depois, `id_imagem` de uma imagem já guardada troca, e `"padrao": true` volta ao retrato. O personagem precisa estar num mapa; com mais de uma peça, o servidor pede o `id_token` e mostra as opções: pergunte à pessoa qual é ("Kael 1" ou "Kael 2"). A imagem vale para a peça em todos os mapas em que ela está. A quantidade de imagens guardadas segue o plano do dono.
 
 ## Transferir o controle
 

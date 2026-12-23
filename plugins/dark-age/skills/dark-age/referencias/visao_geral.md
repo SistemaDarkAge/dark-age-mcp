@@ -9,7 +9,7 @@ O Dark Age (https://darkagerpg.com) é uma mesa virtual (VTT) brasileira para jo
 3. Para detalhes de uma raça, classe ou origem (descrição completa, bônus, habilidades por nível), use `detalhar_opcao`.
 4. Para habilidades, magias e poderes, use `buscar_habilidades` com filtros. São milhares; nunca tente listar todas.
 5. Para fichas personalizadas, leia o guia `ficha_universal` e veja os modelos prontos com `listar_modelos_ficha` e `detalhar_modelo_ficha`.
-6. Para o contexto de uma mesa (história, personagens, ficha preenchida, documentos), use `obter_campanha`, `ler_personagem` e `listar_handouts`. O mestre vê tudo; o jogador vê só o próprio personagem, os nomes do grupo e os handouts já revelados. Nunca conte a um jogador o que só o mestre sabe.
+6. Para o contexto de uma mesa (história, personagens, ficha preenchida, documentos), use `obter_campanha`, `ler_personagem` e `listar_handouts`. O mestre vê tudo; o jogador vê só o próprio personagem, os nomes do grupo e os handouts já revelados. Nunca conte a um jogador o que só o mestre sabe. Para o mestre retomar de onde a mesa parou, `ler_sessao` traz o chat público e os combates da última sessão (guia `mesa`).
 7. Leia os outros guias (`guia_dark_age`) quando a pergunta for sobre como fazer algo na plataforma.
 
 Use sempre os nomes que aparecem no Dark Age. Se um dado não vier das ferramentas, diga que está explicando pela regra geral do sistema e não pelo cadastro do site.
@@ -59,5 +59,5 @@ Uma história de RPG Solo não depende de campanha: use `preparar_historia_solo`
 ## Limites atuais do conector
 
 - Conexões sem a permissão de alterar só **leem**. O servidor confere as permissões de novo ao aplicar cada pedido.
-- Ficam no site: paredes e visão dinâmica, terreno e objetos dentro do 3D, convites, música e os ajustes finos (bônus e receitas). Ações com efeito e som saem pelo conector (guia `acoes`). Nome, descrição e capa da campanha o dono altera pelo tipo `editar_campanha` (a capa vem de `enviar_imagem`).
+- Ficam no site: paredes e visão dinâmica, terreno e objetos dentro do 3D, enviar e tocar músicas, mesa de jogo (cassino), rolar dados e conduzir o combate. Ações com efeito e som saem pelo conector (guia `acoes`), assim como bônus, resistências e receitas (guias `itens` e `habilidades`) e o link de convite (guia `campanhas`). Nome, descrição e capa da campanha o dono altera pelo tipo `editar_campanha` (a capa vem de `enviar_imagem`).
 - O conector não apaga campanhas, personagens, mapas ou documentos, mas uma alteração pode tirar conteúdo (substituir um texto ou a ficha, ou retirar itens e desvincular documentos de uma pista). A prévia diz o que sai: mostre à pessoa antes do sim.
