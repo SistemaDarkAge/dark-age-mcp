@@ -3,8 +3,8 @@
 ## Dados
 
 Três jeitos de rolar:
-- **Roleta de dados (tecla D)**: segure D, leve o mouse até o dado e solte para rolar. Soltar no centro cancela.
-- **Menu de dados**: quantidade de dados, rolagem combinada, vantagem, desvantagem e repetir a última. No celular, agitar o aparelho rola os dados.
+- **Roleta de dados (tecla D)**: segure D, leve o mouse até o dado e solte. O dado fica na mão, em 3D, para arrastar e jogar (com a mão desligada no menu de dados, rola na hora). Soltar no centro ou apertar Esc cancela. Com o D segurado: scroll ou 1 a 9 mudam a quantidade, Shift + scroll ou Shift + 1 a 9 somam um bônus (1d20 + 3; as teclas + e − também), clique junta dados diferentes (1d20 + 2d6), botão direito alterna vantagem e desvantagem e R repete a última rolagem.
+- **Menu de dados** (botão do dado): clique nos dados para montar a rolagem (1d20 + 2d6), some um bônus, escolha vantagem ou desvantagem e aperte Jogar. Botão direito, ou o − do dado, tira um. As últimas rolagens ficam embaixo para repetir com um clique, e a estrela fixa as mais usadas (guardadas naquele aparelho). Shift + clique joga na hora. No celular, agitar o aparelho abre a roleta, ou chacoalha os dados que já estiverem na mão.
 - **Chat**: fórmula entre `!( )`.
 
 ## Chat
@@ -30,6 +30,8 @@ Liberado em todos os planos.
 - Com a visão dinâmica ligada, cada jogador vê só o que o personagem enxerga: distância, paredes e, se a campanha usar, cone de visão (girar o token muda a direção).
 - **Shift + V** liga ou desliga o Fog of War para todos; **V** alterna a visão do mestre, para testar.
 - **Paredes** são invisíveis e só dizem onde o olhar para. **Portas** fechadas bloqueiam; abertas deixam passar. Salve as paredes depois de editar.
+- **Paredes redondas** (só o mestre): em Visão e névoa > **Editar paredes**, ligue **Curvar parede** (tecla **U**) e puxe a parede pelo meio; perto de reto ou de meia-volta ela encaixa sozinha, e **Alt** solta o encaixe. Em **Formas prontas** há Círculo, Meio círculo e Cantos redondos. A visão, a luz e a passagem seguem a curva. Porta ou janela numa parede curva fica reta e o resto continua curvo.
+- **Aparência do escuro** (só o mestre, por mapa 2D ou 2.5D): em Visão e névoa > **Aparência do escuro**, troque o preto por Névoa, Fumaça, Tempestade, Vazio cósmico, Fundo do mar, Geada ou Olhos no escuro e ajuste cor, movimento, contraste e tamanho. A prévia é só do mestre até **Salvar neste mapa**. Muda só o visual: ninguém vê mais do que via antes. Precisa da Visão geral ligada.
 - O alcance base é multiplicado pela visão do personagem (Slider de Visão na ficha) e pela escala do mapa.
 - Dica: desenhe as paredes com o mapa já ajustado à grade e caminhe com um token para achar frestas.
 

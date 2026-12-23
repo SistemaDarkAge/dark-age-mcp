@@ -45,6 +45,26 @@ Alterar: tipo `editar_habilidade` (só as criadas na campanha; as do sistema fic
 
 `buscar_habilidades` mostra os bônus e as resistências atuais. A edição muda só as siglas e os tipos citados; o resto, inclusive ações e vínculos, fica como está. Uma habilidade liberada em níveis diferentes por classe ou origem tem os bônus mudados no site.
 
+## Ritual de Ordem Paranormal
+
+No site, o editor de habilidade tem a aba **Ritual** (só em Ordem Paranormal): a pessoa preenche elemento, círculo, execução, alcance, alvo, duração, resistência e as formas, e a descrição e as ações saem prontas.
+
+Pelo conector, são dois passos. Primeiro a habilidade, na categoria de Rituais do elemento (`id_categoria` de `detalhar_sistema`), ativa, com a descrição neste formato, um item por linha:
+
+```text
+Círculo base: 1º círculo
+Execução: padrão
+Alcance: curto
+Alvo: 1 ser
+Duração: cena
+Resistência: Vontade anula
+O que o ritual faz.
+Discente (+2 PE): o que muda. Requer 2º círculo.
+Verdadeiro (+5 PE): o que muda. Requer 3º círculo e afinidade.
+```
+
+É esse formato que faz a ficha mostrar círculo, custo, campos e formas. Depois, uma `acao` por forma (guia `acoes`), com `id_habilidade` e os nomes `Nome`, `Nome (Discente)` e `Nome (Verdadeiro)`; sem ação, o botão Conjurar fica desativado. O `custo` é em Esforço (PE): 1, 3, 6 ou 10 pelo círculo, mais o adicional da forma.
+
 ## Boas práticas
 
 - Antes de criar, procure com `buscar_habilidades` se já existe algo igual no sistema.
