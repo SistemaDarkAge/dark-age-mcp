@@ -107,6 +107,7 @@ Para ler:
 - Campanhas: `listar_campanhas`, `obter_campanha`, `configuracoes_campanha`, `listar_condicoes`, `listar_ferramentas_mesa`, `ler_personagem`, `conferir_valores`, `listar_acoes`, `listar_acoes_de_cadastro`, `opcoes_acao`, `ler_mapa`, `listar_handouts`, `ler_espaco_historia`, `indice_espaco_historia`, `ler_nota_historia`, `indice_handouts`, `ler_handout`, `listar_roteiros_palco`, `ler_roteiro_palco`, `listar_entidades_personagem`, `ler_sessao`, `ler_item`, `listar_playlists`.
 - Regras e catálogo: `listar_sistemas`, `detalhar_sistema`, `detalhar_opcao`, `buscar_habilidades`, `buscar_itens`, `listar_modelos_ficha`, `detalhar_modelo_ficha`, `comparar_modelos_ficha`.
 - RPG Solo: `listar_historias_solo`, `ler_historia_solo`, `opcoes_historia_solo`, `conferir_historia_solo`.
+- Código de parceria de uso único: oriente o resgate no site em **Perfil → Dados → Presentes → Cupom**, com o e-mail confirmado da parceria. Não peça o código no chat. O benefício não cancela assinaturas pagas. Confira o plano efetivo com `meu_plano`.
 - Limites da pessoa: `minha_conexao` (a conexão só lê ou também grava), `minhas_permissoes` (o papel dela na campanha) e `meu_plano` (o que o plano libera). São três coisas diferentes e valem juntas.
 - Guias: `guia_dark_age` traz os mesmos textos de `referencias/`.
 
@@ -197,7 +198,7 @@ Em `referencias/`:
 
 ## Versão e atualização
 
-Pacote 1.16.2+6f3c8f02, commit 56ad5efa. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
+Pacote 1.16.3+f6411b2b, commit f2d3f866. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
 
 **Confira uma vez por conversa**, no primeiro uso do conector: compare a versão acima com a atual, que o conector informa nas instruções dele e em `versao_atual_skill` de `minha_conexao`.
 

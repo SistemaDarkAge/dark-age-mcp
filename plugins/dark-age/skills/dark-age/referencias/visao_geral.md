@@ -2,6 +2,10 @@
 
 O Dark Age (https://darkagerpg.com) é uma mesa virtual (VTT) brasileira para jogar RPG de mesa online. Tudo acontece dentro de uma **campanha**: o mestre prepara mapas, personagens e regras, e os jogadores entram por convite para jogar com fichas, dados, chat e mapas 2D, 2.5D ou 3D.
 
+## Código de parceria
+
+Para ativar um plano de parceria, entre no site com o e-mail confirmado que recebeu o código. Em **Perfil → Dados → Presentes → Cupom**, cole o código e clique em **Resgatar**. É de uso único. O prazo em meses começa no resgate ou o benefício é vitalício. Vale o plano de maior benefício enquanto estiver ativo. O resgate não exige cartão e não cancela cobranças existentes. Oriente a pessoa a usar o site sem compartilhar o código no chat. Consulte `meu_plano` para conferir o plano efetivo.
+
 ## Como usar este conector
 
 1. Comece por `listar_campanhas` para saber de quais mesas a pessoa participa e em quais ela é mestre.
