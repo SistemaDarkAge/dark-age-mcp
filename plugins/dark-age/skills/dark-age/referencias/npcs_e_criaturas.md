@@ -31,6 +31,10 @@ NPCs e criaturas são **personagens do mestre**: ficam nos grupos da campanha e 
 - Quem pode: o dono da campanha.
 - Depois de aplicar, o NPC aparece na lista de personagens (a mesa aberta precisa recarregar). Para colocá-lo numa cena, use `posicionar_personagem` (guia `mapas`).
 
+## Deixar um jogador controlar
+
+Crie o NPC e depois prepare `transferir_personagem`. O que muda, o que continua igual e a diferença para um personagem de jogador estão em `personagens_e_sistemas`, em "Tipos de personagem".
+
 ## Boas práticas
 
 - Para um grupo de inimigos iguais, crie um NPC e coloque-o várias vezes com `posicionar_personagem` e `nova_copia: true`.

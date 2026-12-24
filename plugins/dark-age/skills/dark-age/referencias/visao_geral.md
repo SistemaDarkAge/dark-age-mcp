@@ -14,7 +14,7 @@ Para ativar um plano de parceria, entre no site com o e-mail confirmado que rece
 4. Para habilidades, magias e poderes, use `buscar_habilidades` com filtros. São milhares; nunca tente listar todas.
 5. Para fichas personalizadas, leia o guia `ficha_universal` e veja os modelos prontos com `listar_modelos_ficha` e `detalhar_modelo_ficha`.
 6. Para o contexto de uma mesa (história, personagens, ficha preenchida, documentos), use `obter_campanha`, `ler_personagem` e `listar_handouts`. O mestre vê tudo; o jogador vê só o próprio personagem, os nomes do grupo e os handouts já revelados. Nunca conte a um jogador o que só o mestre sabe. Para o mestre retomar de onde a mesa parou, `ler_sessao` traz o chat público e os combates da última sessão (guia `mesa`).
-7. Leia os outros guias (`guia_dark_age`) quando a pergunta for sobre como fazer algo na plataforma.
+7. Quando a pergunta for sobre como usar o site ("onde fica", "como eu faço"), leia `como_fazer_no_site`. Para entender uma funcionalidade a fundo, leia o guia dela.
 
 Use sempre os nomes que aparecem no Dark Age. Se um dado não vier das ferramentas, diga que está explicando pela regra geral do sistema e não pelo cadastro do site.
 
@@ -23,6 +23,7 @@ Use sempre os nomes que aparecem no Dark Age. Se um dado não vier das ferrament
 | Tema | Quando ler |
 |---|---|
 | `primeiro_acesso` | Acabou de conectar: conferir a conexão sem alterar nada e escolher o próximo passo |
+| `como_fazer_no_site` | A pessoa pergunta onde fica algo ou em qual botão clicar: passo a passo das telas, no computador e no celular |
 | `campanhas` | Criar campanha, convidar jogadores, papéis de mestre e jogador, planos |
 | `personagens_e_sistemas` | Sistemas oficiais, criação de personagem, atributos, status, raças, classes, origens, habilidades, níveis |
 | `arte_e_historia` | Estilo por sistema, figurino, história, retrato, corpo inteiro e vista do token |

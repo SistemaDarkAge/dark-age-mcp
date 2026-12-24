@@ -94,6 +94,7 @@ Na prévia, diga qual imagem será usada. Nunca mude a configuração de borda d
 | Roteiro de falas do Palco | tipo `roteiro_palco` (ler com `listar_roteiros_palco`) | `mesa` |
 | Preparar um encontro | tipos `grupo_personagem`, `clonar_personagem` e `posicionar_personagem` em conjunto | `encontros` |
 | Passar um personagem a outro jogador | tipo `transferir_personagem` (confirmar no chat) | `personagens_e_sistemas` |
+| "Onde fica", "em qual botão eu clico" | `guia_dark_age` | `como_fazer_no_site` |
 | Clonar NPC ou criatura | tipo `clonar_personagem` | `npcs_e_criaturas` |
 | Nome, descrição e capa da campanha | tipo `editar_campanha` | `campanhas` |
 | Corrigir uma nota da trama | tipo `editar_nota_historia` (antes `indice_espaco_historia` e `ler_nota_historia`) | `espaco_historia` |
@@ -185,7 +186,8 @@ Em `referencias/`:
 - `visao_geral.md`: vocabulário e como usar as ferramentas. Leia primeiro.
 - `montar_campanha.md`: fluxo dos pedidos, conjunto de exemplo, ordem sugerida e quem pode cada coisa. Leia antes de criar ou alterar.
 - `campanhas.md`, `handouts.md`, `habilidades.md`, `itens.md`, `npcs_e_criaturas.md`, `espaco_historia.md`: cada funcionalidade e os dados de cada pedido.
-- `personagens_e_sistemas.md`: sistemas, atributos, classes, origens e criação de personagem.
+- `como_fazer_no_site.md`: onde fica cada coisa nas telas e em qual botão clicar, no computador e no celular.
+- `personagens_e_sistemas.md`: tipos de personagem (jogador, NPC, criatura, ameaça, invocação), sistemas, atributos, classes, origens e criação de personagem.
 - `arte_e_historia.md` reúne referências por sistema, figurino, história, medidas e enquadramento do token.
 - `ficha_universal.md`: componentes, siglas, fórmulas e modelos.
 - `acoes.md`: fórmulas, alvos, dano, custo, condições, efeitos, Grimório e som.
@@ -198,7 +200,7 @@ Em `referencias/`:
 
 ## Versão e atualização
 
-Pacote 1.16.8+b6cf3fc5, commit 919204e5. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
+Pacote 1.16.9+399b0b31, commit 80bc61e6. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
 
 **Confira uma vez por conversa**, no primeiro uso do conector: compare a versão acima com a atual, que o conector informa nas instruções dele e em `versao_atual_skill` de `minha_conexao`.
 

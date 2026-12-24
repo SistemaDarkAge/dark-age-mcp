@@ -44,6 +44,28 @@ Na criação, **Animar token** abre o animador: a imagem já começa a se mexer 
 
 Depois de criado, o personagem evolui pela tela de evolução (subir e descer nível), que guarda o histórico de escolhas.
 
+## Tipos de personagem: quem controla e quando usar
+
+| Tipo | `papel` | Quem controla | Quando usar |
+|---|---|---|---|
+| Personagem de jogador | `jogador` | A pessoa da mesa que é dona dele | O herói de cada participante |
+| Personagem do mestre | `npc` ou `criatura` (são o mesmo tipo no site) | O mestre | Aliados, mercadores, vilões e monstros |
+| Ficha de ameaça | `criatura` com o campo `ameaca` | O mestre | Monstro ou inimigo, só em Ordem Paranormal com a ficha do sistema |
+| Invocação | `invocacao` | A pessoa que invocou, ou quem o mestre escolher | Criatura convocada por um personagem |
+
+Fora de Ordem Paranormal não existe ficha de ameaça: o monstro usa a ficha normal do sistema, ou a Ficha Universal da mesa.
+
+**Quem lê a ficha pelo conector**: o dono da campanha e o assistente leem todas. O jogador lê só as que controla. Se ele perguntar pelos números de um NPC, diga que isso é com o mestre.
+
+**NPC controlado por um jogador**: pode. Crie o NPC com `papel: "npc"` e depois use `transferir_personagem` (veja "Transferir o controle"). O campo `jogador` não serve para NPC na criação. A troca muda só o dono:
+- o personagem continua sendo do tipo Personagem do mestre, então as regras de NPC da campanha, como `morte_automatica_npc`, seguem valendo para ele;
+- o novo dono passa a ler e alterar a ficha. Se ela guarda um segredo, avise o mestre antes;
+- para devolver, transfira de novo para o mestre.
+
+Se a pessoa vai jogar com ele daqui em diante como personagem principal, prefira criar com `papel: "jogador"`. Se não estiver claro, pergunte: "É um aliado que ele controla por um tempo ou o personagem dele?"
+
+**Aliado**: no site, o mestre pode marcar um NPC como **Aliado**, para as ações automáticas não o tratarem como inimigo. O conector não muda essa marca. Colocar o NPC num grupo chamado Aliados só organiza a lista.
+
 ## Ficha de ameaça (Ordem Paranormal)
 
 Use para monstros e inimigos em campanha de Ordem Paranormal com a ficha do sistema. Para um aliado ou uma pessoa que joga como agente, use a ficha normal. Só o dono da campanha cria e altera, e os jogadores não recebem os números.
