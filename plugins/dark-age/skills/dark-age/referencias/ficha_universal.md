@@ -6,7 +6,21 @@ Uma campanha pode ter mais de um modelo de ficha (por exemplo, um para heróis e
 
 ## Como a ficha é montada
 
-A ficha é uma tela onde o mestre arrasta e redimensiona **componentes** (módulos). Dá para selecionar vários (Shift + clique, ou Ctrl + arrastar uma caixa), mover em grupo, alinhar, duplicar e remover. Componentes dentro de um **Grupo** ou **Grupo com Abas** andam junto com ele. Há editor de tema (cores, fontes, fundo) e temas prontos.
+A ficha é uma tela onde o mestre arrasta e redimensiona **componentes** (módulos). Dá para selecionar vários (Shift + clique, ou arrastar uma caixa no fundo da ficha), mover em grupo, alinhar, duplicar, copiar e colar (Ctrl+C / Ctrl+V, até entre fichas), agrupar (Ctrl+G) e remover. O botão **Ímã** liga as linhas guia, que puxam o componente para a borda, o centro e o mesmo espaço dos vizinhos; segurar Alt solta. **Arrumar** acerta o que ficou quase alinhado. Ctrl + roda do mouse dá zoom. Componentes dentro de um **Grupo** ou **Grupo com Abas** andam junto com ele. Há editor de tema (cores, fontes, fundo) e temas prontos. Em **Personalização > Estilo dos componentes** o mestre escolhe entre **Refinado** (minimalista e redondo, com movimentos suaves; a borda começa com opacidade 0 e é ajustada em **Cores > Bordas**) e **Clássico** (o visual original). Ficha em branco começa no Refinado; ficha que já existia continua no Clássico até alguém trocar. A troca muda só a aparência: valores, fórmulas e posições ficam iguais.
+
+## Tamanho ideal
+
+Ficha nova começa em **1200 x 724 px**, a medida das fichas de sistema do Dark Age. Ao redimensionar pelo canto, a folha encaixa nesse tamanho, e o botão **Usar tamanho ideal** aplica a medida em fichas antigas. Outras medidas continuam valendo.
+
+## Ficha no celular
+
+Em tela de celular a Ficha Universal abre em tela cheia, com as abas embaixo e as barras de vida fixas no topo. Esse arranjo é montado sozinho a partir da ficha do PC, e quem joga pode trocar para a versão do PC no botão do topo.
+
+No editor, o seletor **PC | Celular** mostra e ajusta as duas versões:
+- Enquanto ninguém mexe, a versão do celular acompanha cada mudança da ficha do PC ("Automática").
+- Mover ou redimensionar algo no celular trava só aquela aba ("Arrumada por você"): mudanças no PC não desfazem o ajuste, e componente novo entra no espaço livre, com contorno tracejado.
+- Dá para criar, renomear, ordenar e excluir abas, soltar um componente em cima de outra aba, fixar uma barra no topo e esconder um componente só no celular. **Voltar esta aba ao automático** desfaz os ajustes.
+- Textos, fórmulas, siglas e cores são os mesmos nas duas versões. Só o lugar de cada coisa muda.
 
 ## Componentes
 
@@ -22,9 +36,10 @@ A ficha é uma tela onde o mestre arrasta e redimensiona **componentes** (módul
 - Texto Curto e Texto Longo: campos livres.
 - Número: valor numérico (atributo, defesa, carga). Pode ser **fixo por fórmula**.
 - Dropdown: escolhe uma sigla existente e expõe o valor com outro nome (ex.: escolher qual atributo é o de conjuração).
+- Dado de Atributo: sigla, valor e nome do atributo, no formato de um dado (no Refinado: D20, D12, D10, D8, D6 ou D4); pode ter valor central calculado.
+- Dado em Degraus: um dado que sobe e desce de tamanho (Savage Worlds, Dungeon World, dado de uso). O mestre escreve a escala em "Dados da escala": `4, 6, 8, 10, 12`, ou dados fora do comum, como `3, 5, 7, 14, 16, 24`. Pode esgotar. Na fórmula, `1d{SIGLA}` rola o dado atual.
 - Texto + Número: nome com valor.
 - Atributo com Pontos: nome e bolinhas, para atributos graduais (estilo Storyteller).
-- Dado de Atributo: hexágono com rótulos e valor; pode ter valor central calculado.
 - Checklist: itens marcáveis (condições, preparo, objetivos).
 
 **Métricas**
@@ -33,12 +48,33 @@ A ficha é uma tela onde o mestre arrasta e redimensiona **componentes** (módul
 - Barra Cur / Max: valor atual e máximo.
 - Barra de Status: vida, mana e recursos **ligados ao token**, com visual forte. O máximo pode ser calculado (ex.: `10 + CON * 2`). Dano e cura da automação de combate caem nessas barras.
 - Relógio: segmentos em anel (relógios de progresso).
+- Contador: número com botões de somar e tirar (munição, usos, moedas, inspiração). Pode ter mínimo, máximo, passo e um botão que volta ao valor de recarga.
+- Trilha de Dano: caixas marcadas com dano superficial e agravado, ou com contusão, letal e agravado (Storyteller, Vampiro). O máximo pode ser calculado. A sigla vale as caixas **livres**: dano da automação marca, cura desmarca.
+- Escala de Estágios: lista em que só um estágio vale por vez (exaustão, fome, reputação). A sigla é o número do estágio, e o primeiro vale 0.
+- Balança: valor entre dois opostos, com o zero no meio (Luz e Trevas, Ordem e Caos).
+- Espaços por Nível: gastos por nível ou círculo (espaços de magia). A sigla é o total de espaços livres.
+- Corpo por Partes: um valor para cada parte do corpo (armadura ou vida por local).
+- Gráfico de Atributos: desenha um gráfico com os valores de 3 a 10 siglas da ficha. Só mostra.
+
+**Fichas oficiais**: peças das fichas prontas do site, já configuradas. É só arrastar e ajustar. O desenho é o da ficha original: quando ela muda, a peça muda junto.
+- Roda de Ordem, Roda Shinobi, Hexágonos D&D e Pontos Vampiro: são o mesmo componente, o Conjunto de Atributos, com quatro desenhos. Na configuração, cada atributo tem nome e sigla (até 5 na Roda de Ordem, 8 na Shinobi e 12 nas outras), e dá para mudar mínimo, máximo, valor inicial e a fórmula de dado. Nela, `{value}` é o valor do atributo clicado e `{mod}`, o modificador de D&D. Na ficha, clicar rola e o lápis no canto abre a edição dos valores.
+- Barra de Ordem (Barra de Status), Caixas Vampiro (Trilha de Dano), Gotas Vampiro (Marcador de Pontos) e Abas Oficiais (Grupo com Abas): são os componentes comuns com outro desenho.
+- Escudo de CA (Número), Gemas de Magia (Espaços por Nível) e Riscos de NEX (Barra Cur / Max): também são componentes comuns com outro desenho. O escudo tem a versão de D&D 5.5e e a de 2014. Nos riscos, a configuração define quantos são e o texto depois do número, como `%`; clicar num risco leva o valor até ele.
+- Contra a Morte: marca sucessos e falhas até um limite, com um botão que rola o dado. Os nomes dos lados, o limite (até 10), os avisos e a fórmula mudam na configuração, então serve para qualquer disputa de dois lados. O jogador rola e marca o resultado.
+- Quem já tem um desses componentes comuns na ficha não precisa trocar: basta escolher em "Desenho", na configuração dele. O Grupo com Abas aceita o visual de Ordem Paranormal, D&D 5.5e, Tormenta 20, Vampiro, Shinobi no Sho, Cyberpunk RED, Delta Green e O Um Anel.
+- Em "Cores", a peça usa as cores da ficha ou um dos temas da ficha original.
 
 **Cálculos**
 - Cálculo em Lista: para perícias e listas repetidas; cada linha tem nome, colunas, total e rolagem própria.
 - Cálculo Único: um cálculo isolado (iniciativa, defesa, ataque) com parcelas e rolagem opcional.
+- Tabela de Faixas: transforma um valor em outro por faixas, "a partir de = resultado". Ex.: entrada `XP`, faixas `0=1, 300=2, 900=3` dá o nível; o resultado também pode ser um dado, como `1d6`.
 
 **Estrutura**: Tabela (colunas livres) e Lista Livre (linhas que o jogador adiciona).
+- Ataques e Rolagens: linhas com nome, teste e dano, cada um com o seu botão de rolar. As fórmulas aceitam siglas, como `1d20 + FOR`.
+- Cartões: textos que abrem e fecham (talentos, magias escritas à mão, traços), com etiqueta e marca de "usado".
+- Etiquetas: palavras curtas que o jogador cria e risca quando gasta (aspectos, condições, vínculos).
+
+Os componentes que estrearam há menos de dois meses aparecem com a tag "novo" na lista do editor.
 
 **Interação**: Botão de Ação. Rola dados (normal, vantagem, desvantagem), altera campos, troca de aba, mostra ou esconde componentes, troca o fundo e dispara animações.
 
@@ -56,7 +92,7 @@ Componentes numéricos têm "Salvar valor em": **personagem** (todos os tokens c
 
 **Sigla** é o apelido do componente nas fórmulas (FOR, DES, VIDA). Maiúsculas e acentos não importam. Sem sigla, o rótulo vira a sigla, mas renomear o rótulo quebra as fórmulas: defina sempre uma sigla. Cada sigla deve ser única na ficha.
 
-Componentes que expõem sigla: Número, Dropdown, Texto + Número, Atributo com Pontos, Marcador de Pontos, Slider, Barra Cur / Max, Dado de Atributo e Barra de Status. Sufixos:
+Componentes que expõem sigla: Número, Dropdown, Texto + Número, Atributo com Pontos, Marcador de Pontos, Slider, Barra Cur / Max, Dado de Atributo, Barra de Status, Contador, Dado em Degraus, Trilha de Dano, Escala de Estágios, Balança, Tabela de Faixas, Espaços por Nível e Corpo por Partes. Sufixos:
 
 | Componente | Sufixos |
 |---|---|
@@ -65,6 +101,10 @@ Componentes que expõem sigla: Número, Dropdown, Texto + Número, Atributo com 
 | Atributo com Pontos | `_DOTS`, `_MAX` |
 | Barra Cur / Max, Barra de Status | `_CUR`, `_MAX` |
 | Dropdown | `_VALUE` |
+| Contador, Dado em Degraus, Escala de Estágios, Balança | `_VALUE`, `_MIN`, `_MAX` |
+| Trilha de Dano | `_MAX` (caixas), `_DANO` (marcadas), `_GRAVE` |
+| Espaços por Nível | `_1`, `_2`... (livres em cada linha, na ordem) |
+| Corpo por Partes | `_CABECA`, `_TRONCO`, `_BRACO_D`, `_BRACO_E`, `_PERNA_D`, `_PERNA_E` |
 
 Exemplos:
 
@@ -92,11 +132,11 @@ Há modelos de ficha enviados pela comunidade e aprovados pela equipe (Storytell
 
 1. Pergunte quais atributos, perícias e recursos o sistema tem e como se rola um teste.
 2. Proponha as siglas (curtas e únicas) e as fórmulas de dado de cada atributo e perícia.
-3. Recursos que sobem e descem (vida, mana, sanidade) viram **Barra de Status**, com máximo calculado.
-4. Perícias viram **Cálculo em Lista**; defesa e iniciativa, **Cálculo Único** ou **Número por fórmula**.
+3. Recursos que sobem e descem (vida, mana, sanidade) viram **Barra de Status**, com máximo calculado. Vida marcada em caixas vira **Trilha de Dano**; munição e usos, **Contador**; espaços de magia, **Espaços por Nível**.
+4. Perícias viram **Cálculo em Lista**; defesa e iniciativa, **Cálculo Único** ou **Número por fórmula**; ataques com teste e dano, **Ataques e Rolagens**; o que sai de uma tabela do livro (nível por XP, bônus por atributo), **Tabela de Faixas**.
 5. Organize em **Grupo com Abas** (Principal, Combate, Habilidades, Inventário, História).
 6. Procure um modelo parecido em `listar_modelos_ficha` e sugira partir dele.
-7. Com a permissão de alterar, monte o JSON adaptando o modelo (`detalhar_modelo_ficha` com `incluir_estrutura`) e grave: `preparar_campanha` com `ficha_universal: true` para uma campanha nova, ou `preparar_pedido` tipo `ficha_universal` (slot 1 a 3) numa campanha que já usa Ficha Universal. Para alterar a ficha atual, leia-a do mesmo jeito com `id_campanha` e devolva-a alterada. Sem a permissão, entregue a lista de componentes para a pessoa montar no editor.
+7. Com a permissão de alterar, monte o JSON adaptando o modelo (`detalhar_modelo_ficha` com `incluir_estrutura`) e grave: `preparar_campanha` com `ficha_universal: true` para uma campanha nova, ou `preparar_pedido` tipo `ficha_universal` (slot 1 a 3) numa campanha que já usa Ficha Universal. Para alterar a ficha atual, leia-a do mesmo jeito com `id_campanha` e devolva-a alterada, mantendo a chave `celular` e os módulos com `so: "celular"` como vieram (são os ajustes de quem montou a ficha para o celular). Ficha nova usa `sheetWidth: 1200` e `sheetHeight: 724` e não precisa da chave `celular`. Sem a permissão, entregue a lista de componentes para a pessoa montar no editor.
 
 
 ## Antes de trocar o modelo de uma ficha
