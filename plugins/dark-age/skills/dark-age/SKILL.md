@@ -77,7 +77,7 @@ Na prévia, diga qual imagem será usada. Nunca mude a configuração de borda d
 | Ajustar um token já no mapa (rotação, espelho, escondido, tamanho, camada, transporte) | tipo `editar_token` | `mapas` |
 | Importar mapa UVTT de um link https (já traz imagem, grade, paredes, portas e luzes; em `preparar_conjunto` vira passo `mapa_uvtt`) | tipo `mapa_uvtt` | `mapas`, `montar_campanha` |
 | Relógio, contador, timer, tabela de rolagem, cadeado, baralho | `listar_ferramentas_mesa`, tipo `ferramenta_mesa` | `mesa` |
-| Carta, documento, bilhete | tipos `handout`, `editar_handout` | `handouts` |
+| Carta, documento, bilhete (cópias, transferência pelo painel de miniaturas do inventário, posse e baús de objetos só no site) | tipos `handout`, `editar_handout` | `handouts` |
 | Saber onde a mesa parou na última sessão (só o mestre) | `ler_sessao`; depois ofereça guardar com os tipos `anotacao_mestre`, `cronica_campanha` | `mesa` |
 | Item da loja da campanha, com bônus, resistências e receitas | `ler_item`; tipos `item`, `editar_item` | `itens` |
 | Bônus, resistência, nome ou retrato na ficha de um personagem | tipos `bonus_personagem`, `resistencia_personagem`, `editar_personagem` | `personagens_e_sistemas` |
@@ -166,7 +166,7 @@ Quando a pessoa entrega um livro, PDF ou zip com uma campanha inteira, monte **t
 4. Não pergunte configurações que o padrão já resolve (`configuracoes_campanha`): a campanha nova já abre pronta.
 5. **Divida o trabalho pelos limites**: 60 passos por conjunto, 60 pedidos de escrita por hora na conta, 30 imagens por hora e o tamanho de arquivo e o espaço do plano. Um capítulo por conjunto. Se parar no meio (parcial), retome com o mesmo id ou `continuar_de`: nunca refaça por conta própria, para não duplicar cadastros.
 6. **Imagens**: `enviar_imagem` (`url` https ou `imagem_base64`). Muitos clientes de chat não enviam arquivos locais por aqui: teste com uma imagem; se falhar, peça à pessoa que suba as figuras na galeria do site e use `listar_imagens`. Diga quais documentos ou mapas ficaram sem imagem.
-7. Ao final (e para retomar numa conversa nova), chame `conferir_campanha` com os nomes do inventário, use nos cadastros os mesmos nomes, cadastre só o que vier em `faltando`, trate os problemas com o mestre, mostre a tabela "no material x cadastrado" e entregue: pronto, faltando e o que **depende da pessoa no site** (ligar cadeado a porta, mesa de jogo, paredes e visão dinâmica, enviar e tocar músicas).
+7. Ao final (e para retomar numa conversa nova), chame `conferir_campanha` com os nomes do inventário, use nos cadastros os mesmos nomes, cadastre só o que vier em `faltando`, trate os problemas com o mestre, mostre a tabela "no material x cadastrado" e entregue: pronto, faltando e o que **depende da pessoa no site** (ligar cadeado a porta, pista ou baú de objeto, retrancar o baú, mesa de jogo, paredes e visão dinâmica, enviar e tocar músicas).
 
 ## Cuidados que evitam erro
 
@@ -200,7 +200,7 @@ Em `referencias/`:
 
 ## Versão e atualização
 
-Pacote 1.16.9+399b0b31, commit 80bc61e6. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
+Pacote 1.18.2+8f8dfa48, commit 79532a23. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
 
 **Confira uma vez por conversa**, no primeiro uso do conector: compare a versão acima com a atual, que o conector informa nas instruções dele e em `versao_atual_skill` de `minha_conexao`.
 
