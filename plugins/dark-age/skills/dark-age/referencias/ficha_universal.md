@@ -4,6 +4,17 @@ A Ficha Universal é um editor visual de fichas, sem código. Serve para homebre
 
 Uma campanha pode ter mais de um modelo de ficha (por exemplo, um para heróis e outro para monstros). Na criação do personagem, a etapa **Ficha** pergunta qual usar.
 
+## Ajuda da Nyx no editor
+
+No painel da campanha, o mestre abre o lápis, escolhe **Sistema** e entra em **Editar fichas universais**. Ao criar ou editar uma ficha, abra a Nyx no canto do editor. Em **Pergunte à Nyx**, descreva o que quer montar, por exemplo “como faço uma barra de mana?”. Ao escolher uma peça na ajuda, a Nyx aponta para ela no painel de componentes. Adicione ou selecione a peça e abra **Configurar** para acompanhar as opções disponíveis.
+
+- **Jornadas** orienta a montagem por etapas, inclusive a organização da versão para celular.
+- **Fórmulas** traz exemplos com as siglas da ficha. Confira os nomes em **Guia → Siglas** e experimente as contas em **Guia → Fórmulas**.
+- **Revisar** mostra o que conferir, como uma sigla repetida ou um gráfico com poucos atributos.
+- Em **Como acompanhar**, escolha **Passo a passo**, **Sugestões** ou **Só quando eu chamar**.
+
+A Nyx orienta. Quem edita aplica as configurações e usa **Salvar ficha** para gravar o modelo na campanha.
+
 ## Como a ficha é montada
 
 A ficha é uma tela onde o mestre arrasta e redimensiona **componentes** (módulos). Dá para selecionar vários (Shift + clique, ou arrastar uma caixa no fundo da ficha), mover em grupo, alinhar, duplicar, copiar e colar (Ctrl+C / Ctrl+V, até entre fichas), agrupar (Ctrl+G) e remover. O botão **Ímã** liga as linhas guia, que puxam o componente para a borda, o centro e o mesmo espaço dos vizinhos; segurar Alt solta. **Arrumar** acerta o que ficou quase alinhado. Ctrl + roda do mouse dá zoom. Componentes dentro de um **Grupo** ou **Grupo com Abas** andam junto com ele. Há editor de tema (cores, fontes, fundo) e temas prontos. Em **Personalização > Estilo dos componentes** o mestre escolhe entre **Refinado** (minimalista e redondo, com movimentos suaves; a borda começa com opacidade 0 e é ajustada em **Cores > Bordas**) e **Clássico** (o visual original). Ficha em branco começa no Refinado; ficha que já existia continua no Clássico até alguém trocar. A troca muda só a aparência: valores, fórmulas e posições ficam iguais.
@@ -35,7 +46,7 @@ No editor, o seletor **PC | Celular** mostra e ajusta as duas versões:
 **Campos**
 - Texto Curto e Texto Longo: campos livres.
 - Número: valor numérico (atributo, defesa, carga). Pode ser **fixo por fórmula**.
-- Dropdown: escolhe uma sigla existente e expõe o valor com outro nome (ex.: escolher qual atributo é o de conjuração).
+- Dropdown: em **Origem das opções**, escolha **Identificadores** para selecionar uma sigla existente (por exemplo, o atributo de conjuração) ou **Lista manual** para digitar as **Opções manuais** separadas por vírgula. Defina um identificador para usar o valor escolhido em outras fórmulas.
 - Dado de Atributo: sigla, valor e nome do atributo, no formato de um dado (no Refinado: D20, D12, D10, D8, D6 ou D4); pode ter valor central calculado.
 - Dado em Degraus: um dado que sobe e desce de tamanho (Savage Worlds, Dungeon World, dado de uso). O mestre escreve a escala em "Dados da escala": `4, 6, 8, 10, 12`, ou dados fora do comum, como `3, 5, 7, 14, 16, 24`. Pode esgotar. Na fórmula, `1d{SIGLA}` rola o dado atual.
 - Texto + Número: nome com valor.
@@ -76,7 +87,7 @@ No editor, o seletor **PC | Celular** mostra e ajusta as duas versões:
 
 Os componentes que estrearam há menos de dois meses aparecem com a tag "novo" na lista do editor.
 
-**Interação**: Botão de Ação. Rola dados (normal, vantagem, desvantagem), altera campos, troca de aba, mostra ou esconde componentes, troca o fundo e dispara animações.
+**Interação**: o **Botão de Ação** da ficha rola dados (normal, vantagem ou desvantagem), troca a aba ou o fundo, mostra ou esconde componentes e abas e dispara animações. Para selecionar alvos, aplicar dano, curar, gastar mana ou impor condições automaticamente, configure uma ação no personagem, item ou habilidade (guia `acoes`). O botão da ficha por si só não aplica dano nem desconta recursos.
 
 **Especial** (integrados à mesa)
 - Slider de Visão: alcance de visão do personagem no mapa.
