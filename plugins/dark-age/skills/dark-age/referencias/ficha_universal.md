@@ -6,12 +6,18 @@ Uma campanha pode ter mais de um modelo de ficha (por exemplo, um para heróis e
 
 ## Ajuda da Nyx no editor
 
-No painel da campanha, o mestre abre o lápis, escolhe **Sistema** e entra em **Editar fichas universais**. Ao criar ou editar uma ficha, abra a Nyx no canto do editor. Em **Pergunte à Nyx**, descreva o que quer montar, por exemplo “como faço uma barra de mana?”. Ao escolher uma peça na ajuda, a Nyx aponta para ela no painel de componentes. Adicione ou selecione a peça e abra **Configurar** para acompanhar as opções disponíveis.
+No painel da campanha, o mestre abre o lápis, escolhe **Sistema** e entra em **Editar fichas universais**. A Nyx fica no canto do editor e ajuda em dois níveis:
 
-- **Jornadas** orienta a montagem por etapas, inclusive a organização da versão para celular.
+- **No balão**, ela comenta o que a pessoa está fazendo: a peça escolhida, o campo em que está escrevendo, o próximo passo. **Mais uma dica** traz outra.
+- **No caderno**, ela explica a peça por dentro: como montar, tudo o que dá para mudar nela, as siglas que ela cria, um exemplo e com o que combina. Abra com **Destrinchar a peça** (com uma peça selecionada) ou **Perguntar**. **Só o essencial** volta ao balão.
+
+No caderno, em **Pergunte à Nyx**, descreva o que quer montar, por exemplo “como faço uma barra de mana?”. Ao escolher uma peça na ajuda, a Nyx aponta para ela no painel de componentes. As abas do caderno:
+
+- **Jornadas** orienta a montagem por etapas, inclusive a organização da versão para celular. Dá para pular etapas, pausar e retomar depois.
 - **Fórmulas** traz exemplos com as siglas da ficha. Confira os nomes em **Guia → Siglas** e experimente as contas em **Guia → Fórmulas**.
 - **Revisar** mostra o que conferir, como uma sigla repetida ou um gráfico com poucos atributos.
-- Em **Como acompanhar**, escolha **Passo a passo**, **Sugestões** ou **Só quando eu chamar**.
+
+**Pode ir dormir, Nyx** a transforma no gatinho do canto; um toque nele a acorda.
 
 A Nyx orienta. Quem edita aplica as configurações e usa **Salvar ficha** para gravar o modelo na campanha.
 

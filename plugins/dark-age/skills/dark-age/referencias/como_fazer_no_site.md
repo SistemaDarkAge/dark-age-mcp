@@ -21,7 +21,7 @@ Passo a passo das telas, para quando a pessoa pergunta "onde fica" ou "em qual b
 - Datas e diário: abas **Calendário** e **Crônica**, no painel da campanha.
 - Sair de vez de uma mesa: no painel, **Sair da campanha**. Avise que isso tira a pessoa do grupo; para só parar por hoje, basta fechar.
 - Ficha própria (Ficha Universal) (mestre): ao criar a campanha, na etapa **Sistema**, marque **Ficha Universal**. Para mudar depois: painel da campanha, lápis, **Sistema**, **Editar fichas universais**. **Buscar template** traz uma pronta.
-- No editor da Ficha Universal da campanha, abra a Nyx no canto da tela. Em **Pergunte à Nyx**, diga o que quer construir. Para seguir um roteiro, escolha **Jornadas**. **Fórmulas** mostra exemplos e **Revisar** ajuda a localizar problemas. A pessoa aplica as mudanças e salva a ficha. Mais detalhes no guia `ficha_universal`.
+- No editor da Ficha Universal da campanha, a Nyx fica no canto da tela e comenta cada peça escolhida. **Destrinchar a peça** abre o caderno dela, com tudo o que a peça tem e faz. **Perguntar** também abre o caderno: em **Pergunte à Nyx**, diga o que quer construir. Para seguir um roteiro, escolha **Jornadas**. **Fórmulas** mostra exemplos e **Revisar** ajuda a localizar problemas. A pessoa aplica as mudanças e salva a ficha. Mais detalhes no guia `ficha_universal`.
 - Jogar sem grupo: **Histórias**, no menu principal.
 
 ## Personagens

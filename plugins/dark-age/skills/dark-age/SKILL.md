@@ -22,7 +22,7 @@ Primeira vez que a pessoa usa o conector, ou ela pergunta se a conexão funciono
 | Importar ficha ou livro de outro lugar | seção "Trazer uma ficha de outro site" e "Aventura pronta de um livro" |
 | Ficha nativa (sistema pronto) | `ler_personagem`, `conferir_valores`, `evoluir_personagem`, `ajustar_valores` |
 | Ficha Universal | `detalhar_modelo_ficha`, tipo `ficha_personagem` |
-| Aprender a montar uma Ficha Universal no site | Guia `ficha_universal` e **Pergunte à Nyx** no editor da campanha. Para dano e consumo de recursos automáticos, siga o guia `acoes` |
+| Aprender a montar uma Ficha Universal no site | Guia `ficha_universal` e, no editor da campanha, a Nyx: **Destrinchar a peça** explica o componente selecionado e **Pergunte à Nyx** responde pelo objetivo. Para dano e consumo de recursos automáticos, siga o guia `acoes` |
 | História de RPG Solo (jogar sozinho, sem campanha) | seção "História de RPG Solo" e guia `rpg_solo` |
 | Ação (ataque, magia, poder) | `opcoes_acao`, `listar_acoes` ou `listar_acoes_de_cadastro`, tipo `acao` (guia `acoes`) |
 
@@ -201,7 +201,7 @@ Em `referencias/`:
 
 ## Versão e atualização
 
-Pacote 1.18.4+2efabedb, commit 6f6050a6. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
+Pacote 1.18.5+5ef22162, commit 9de1eec3. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
 
 **Confira uma vez por conversa**, no primeiro uso do conector: compare a versão acima com a atual, que o conector informa nas instruções dele e em `versao_atual_skill` de `minha_conexao`.
 
