@@ -73,6 +73,7 @@ Os tipos de personagem e quem controla cada um estão em `personagens_e_sistemas
 - Grade: no 2D, **Grid**, nas ferramentas da mesa. No 2.5D, **Editar**, **Mundo**, **Grade**.
 - Visão dos jogadores: **Visão e névoa**, **Visão geral**. **Visão do mestre** mostra o mapa como eles veem.
 - Paredes que tapam a visão: **Visão e névoa**, **Editar paredes**. **Nova parede** risca, **Curvar parede** arredonda, **Portas e janelas** abre passagens, **Paredes automáticas** (plano Duque) procura as paredes da imagem. Termine em **Salvar paredes**.
+- Para encontrar paredes na imagem 2D ou 2.5D, o mestre com plano Duque ou superior abre **Paredes automáticas** em **Editar paredes**. Use **Um clique** no mapa inteiro ou **Detectar uma região** e arraste um retângulo. Confira as linhas tracejadas e os aros de fresta com **Testar visão**, depois use **Pôr no mapa** e **Salvar paredes**. O guia `mesa` explica os outros modos e ajustes.
 - Visão no escuro de um personagem: **Visão e névoa**, **Distância da visão**, **Visão no escuro**. Informe as casas e salve.
 - Efeito visual no token: botão direito no token, **Efeito do token**, **Efeito visual**.
 - Aparência do escuro: **Visão e névoa**, **Aparência do escuro**. O grupo vê depois de **Salvar neste mapa**.

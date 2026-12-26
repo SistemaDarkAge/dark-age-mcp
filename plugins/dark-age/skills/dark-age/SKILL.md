@@ -63,6 +63,7 @@ Na prévia, diga qual imagem será usada. Nunca mude a configuração de borda d
 | Dar habilidade a um personagem | tipo `habilidade_personagem` | `personagens_e_sistemas` |
 | Pôr item no inventário e equipar | tipo `inventario` | `personagens_e_sistemas` |
 | Mapa 2D, 2.5D ou 3D | tipo `mapa` | `mapas` |
+| Detectar paredes na imagem de um mapa 2D ou 2.5D | Só no site, para o mestre com Duque ou superior. Explique **Editar paredes** > **Paredes automáticas**, **Detectar uma região**, **Testar visão**, **Pôr no mapa** e **Salvar paredes**. O conector não executa a detecção. | `mesa` |
 | Colocar personagem no mapa | tipo `posicionar_personagem` | `mapas` |
 | Onde os jogadores começam | tipo `posicao_inicial` | `mapas` |
 | Pista, documento ou item escondido na cena | tipo `ponto_interesse` | `mapas` |
@@ -202,7 +203,7 @@ Em `referencias/`:
 
 ## Versão e atualização
 
-Pacote 1.18.6+f203c234, commit 683c124b. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
+Pacote 1.18.7+ccfec3b2, commit 6f46bf3e. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
 
 **Confira uma vez por conversa**, no primeiro uso do conector: compare a versão acima com a atual, que o conector informa nas instruções dele e em `versao_atual_skill` de `minha_conexao`.
 
