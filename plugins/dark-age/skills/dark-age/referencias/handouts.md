@@ -15,7 +15,7 @@ Handouts são os documentos da campanha que o mestre entrega aos jogadores: cart
 - Quando o personagem tem cópias, o painel **Handouts** aparece abaixo dos itens no **Inventário**. Clique na miniatura para abrir o documento. Para passar cópias adiante, use o ícone de transferência no canto da miniatura, escolha o personagem e a quantidade e confirme em **Transferir**.
 - **Com o grupo** mostra quem guarda os documentos revelados. A consulta fica no painel e também na biblioteca de handouts da mesa, mesmo para quem não tem cópias. Só o mestre vê todas as posses de documentos ocultos.
 - No mapa, um handout novo colocado como peça ganha uma cópia. No 3D, salve a cena. Em **Documentos** de um ponto ou baú, selecione o handout em **Escolher documento**. Ele entra na lista com uma cópia. Ajuste a quantidade se precisar. Zero mantém só a consulta, inclusive nos anexos antigos. Para jogadores pegarem, revele o documento e o ponto ou libere o baú. **Pegar** leva uma cópia e retira o vínculo quando acaba. A imagem ou modelo que representa o ponto permanece no mapa.
-- Posse, entrega, transferência, estoque de cópias e baús de objetos são configurados no site. O conector não faz essas operações nem lista os donos.
+- Posse, entrega, transferência, estoque de cópias e baús de objetos são configurados no site. O conector não faz essas operações nem lista os donos. Quem recebeu cópia de um documento oculto lê o texto no **Inventário** do site: pelo conector o jogador só lê os revelados.
 
 ## Pelo conector
 

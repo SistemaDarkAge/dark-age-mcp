@@ -84,6 +84,7 @@ Na prévia, diga qual imagem será usada. Nunca mude a configuração de borda d
 | Bônus, resistência, nome ou retrato na ficha de um personagem | tipos `bonus_personagem`, `resistencia_personagem`, `editar_personagem` | `personagens_e_sistemas` |
 | Anotações do personagem (o jogador guarda pistas e planos) | tipo `anotacao_personagem` | `personagens_e_sistemas` |
 | Outra imagem para o token (forma de lobo, ferido) | tipo `imagem_token` | `personagens_e_sistemas` |
+| Livro de regras ou homebrew (classes, raças, habilidades, itens) | seção "Livro de regras ou homebrew" | `importacao` |
 | Raça, classe ou origem própria da campanha | tipos `raca_campanha`, `classe_campanha`, `origem_campanha` | `campanhas` |
 | Link para os jogadores entrarem | tipo `convite_campanha` | `campanhas` |
 | Pôr uma playlist da pessoa na campanha | `listar_playlists`, tipo `playlist_campanha` | `mesa` |
@@ -201,7 +202,7 @@ Em `referencias/`:
 
 ## Versão e atualização
 
-Pacote 1.18.5+5ef22162, commit 9de1eec3. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
+Pacote 1.18.6+f203c234, commit 683c124b. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
 
 **Confira uma vez por conversa**, no primeiro uso do conector: compare a versão acima com a atual, que o conector informa nas instruções dele e em `versao_atual_skill` de `minha_conexao`.
 

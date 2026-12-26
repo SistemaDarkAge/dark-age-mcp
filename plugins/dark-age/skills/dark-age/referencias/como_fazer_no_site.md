@@ -72,9 +72,11 @@ Os tipos de personagem e quem controla cada um estão em `personagens_e_sistemas
 - Trocar entre 2D e 2.5D: em **Mapas**, **Editar mapa**.
 - Grade: no 2D, **Grid**, nas ferramentas da mesa. No 2.5D, **Editar**, **Mundo**, **Grade**.
 - Visão dos jogadores: **Visão e névoa**, **Visão geral**. **Visão do mestre** mostra o mapa como eles veem.
-- Paredes que tapam a visão: **Visão e névoa**, **Editar paredes**. **Nova parede** risca, **Curvar parede** arredonda, **Portas e janelas** abre passagens. Termine em **Salvar paredes**.
+- Paredes que tapam a visão: **Visão e névoa**, **Editar paredes**. **Nova parede** risca, **Curvar parede** arredonda, **Portas e janelas** abre passagens, **Paredes automáticas** (plano Duque) procura as paredes da imagem. Termine em **Salvar paredes**.
+- Visão no escuro de um personagem: **Visão e névoa**, **Distância da visão**, **Visão no escuro**. Informe as casas e salve.
+- Efeito visual no token: botão direito no token, **Efeito do token**, **Efeito visual**.
 - Aparência do escuro: **Visão e névoa**, **Aparência do escuro**. O grupo vê depois de **Salvar neste mapa**.
-- Editor de mundo (2.5D e 3D): **Editar**, nas ferramentas da mesa. **Mundo** tem terreno, água e grade; **Construir** tem o **Construtor**; **Luz** tem tochas e lâmpadas; **Céu e clima** tem dia e noite. Ctrl K busca uma ferramenta. Clique em **Salvar** e volte em **Modo jogo**.
+- Editor de mundo (2.5D e 3D): **Editar**, nas ferramentas da mesa. **Mundo** tem terreno, água e grade; **Construir** (ou a maquete no canto) traz casas, relevo, objetos e luzes; **Luz** tem tochas e lâmpadas; **Céu e clima** tem dia e noite. Ctrl K busca uma ferramenta. Clique em **Salvar** e volte em **Modo jogo**.
 - Mapa pesado: no editor de mundo, **Acabamento**, **Qualidade gráfica**.
 
 ## Conta e MCP

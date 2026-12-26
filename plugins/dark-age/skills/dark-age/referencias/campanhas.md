@@ -33,7 +33,7 @@ Pelo conector, o dono pede o link: tipo `convite_campanha` com `{}` liga o convi
 Use `meu_plano` para saber o plano da pessoa, quantas campanhas ela ainda pode criar e a tabela completa do que cada plano libera. Resumo:
 
 - **Aldeão** (gratuito): até 3 campanhas ativas como mestre, 1 guilda, até 5 mapas 2.5D por campanha, sem mapas 3D. Ferramentas de mesa com teto por campanha (relógios, contadores, timers, tabelas e travas). Clima com os efeitos básicos.
-- **Duque**: campanhas ilimitadas, até 3 guildas, 2.5D ilimitado, 5 mapas 3D por campanha (mais espaços extras comprados com moedas), magias 3D, livro 3D em handouts, clima completo, texturas de dado especiais, banners e prioridade na fila.
+- **Duque**: campanhas ilimitadas, até 3 guildas, 2.5D ilimitado, 5 mapas 3D por campanha (mais espaços extras comprados com moedas), magias 3D, livro 3D em handouts, clima completo, paredes automáticas, todos os efeitos visuais de token, texturas de dado especiais, banners e prioridade na fila.
 - **Arquiduque**: tudo do Duque, mapas 3D sem limite, importação de modelo 3D em handouts e conjuntos de magia personalizados.
 - **Escudeiro**: planos à parte com mais armazenamento.
 - Para todos: Ficha Universal, visão dinâmica e Fog of War.

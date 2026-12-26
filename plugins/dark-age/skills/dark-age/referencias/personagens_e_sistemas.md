@@ -172,7 +172,7 @@ Ao criar do zero, consulte `arte_e_historia` para ligar o figurino, a pose e o e
 Depois de criado:
 - `ficha_personagem`: `{ "id_personagem", "valores": [...] }` preenche a **Ficha Universal** e só ela. Não serve para ficha nativa.
 - `habilidade_personagem`: `{ "id_personagem", "id_habilidade" }` (ids de `buscar_habilidades`). As habilidades automáticas de classe e origem já entram sozinhas; se o personagem já tem, nada muda.
-- `inventario`: `{ "id_personagem", "id_item", "quantidade", "equipar": "Mão direita" }`. O id vem de `buscar_itens` ou do pedido que criou o item; os espaços, de `detalhar_sistema`.
+- `inventario`: `{ "id_personagem", "id_item", "quantidade", "equipar": "Mão direita" }`. O id vem de `buscar_itens` (sistema, campanha e, se a mesa usar, a biblioteca pessoal do mestre) ou do pedido que criou o item; os espaços, de `detalhar_sistema`.
 
 ## Leituras de sigla comuns
 
