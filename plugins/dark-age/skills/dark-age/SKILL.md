@@ -201,7 +201,7 @@ Em `referencias/`:
 
 ## Versão e atualização
 
-Pacote 1.18.3+ffc9aa1c, commit 258cbb9d. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
+Pacote 1.18.4+2efabedb, commit 6f6050a6. Se a pessoa perguntar qual versão da skill você usa, responda com estes números.
 
 **Confira uma vez por conversa**, no primeiro uso do conector: compare a versão acima com a atual, que o conector informa nas instruções dele e em `versao_atual_skill` de `minha_conexao`.
 
